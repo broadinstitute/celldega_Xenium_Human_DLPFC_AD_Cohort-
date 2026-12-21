@@ -1,0 +1,33 @@
+{
+    "technology": "Xenium",
+    "segmentation_approach": [
+        "default"
+    ],
+    "max_pyramid_zoom": 15,
+    "tile_size": 250,
+    "image_info": [
+        {
+            "name": "dapi",
+            "button_name": "DAPI",
+            "color": [
+                0,
+                0,
+                255
+            ]
+        }
+    ],
+    "image_format": ".webp",
+    "use_int_index": true,
+    "use_row_groups": false,
+    "image_scaling": {
+        "source_image": "morphology_focus_0000.ome.tif",
+        "channels": {
+            "dapi": {
+                "method": "percentile_99.9",
+                "lut_max": 7590.0,
+                "display_max_factor": 5.0,
+                "display_max": 37950.0
+            }
+        }
+    }
+}
